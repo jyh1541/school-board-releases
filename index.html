@@ -85,7 +85,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="preload" as="font" type="font/woff2" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-8ExtraBold.woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=18">
+  <link rel="stylesheet" href="assets/css/site.css?v=19">
 
   <script type="importmap">
   {
@@ -287,6 +287,7 @@
           <a class="btn btn-ghost btn-lg" href="https://m.schoolboard.cc" target="_blank" rel="noopener noreferrer">휴대폰에서 열기</a>
         </div>
         <p class="download-meta"><span id="latest-version"></span>Windows 10, 11에서 쓸 수 있어요. 설치 중 경고 창이 뜨면 바로 아래 안내를 따라 주세요.</p>
+        <a class="download-alert" href="#smart-app-control"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5 1.6 20.5h20.8L12 2.5Zm-1.1 6.6h2.2l-.3 6h-1.6l-.3-6ZM12 18.3a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Z"/></svg><span>‘스마트 앱 컨트롤’ 창이 뜨며 설치가 막혔나요? <b>해결 방법 보기</b></span></a>
       </div>
     </section>
 
@@ -329,6 +330,32 @@
             <img src="assets/img/install/smartscreen-2.webp" alt="실행 버튼 누르기" width="532" height="498" loading="lazy">
           </div>
         </article>
+
+        <article class="help-step help-sac" id="smart-app-control">
+          <h3><span class="step-no">3</span>‘스마트 앱 컨트롤’이 설치를 막으면</h3>
+          <p class="sac-lead"><strong>시작 &gt; 스마트 앱 컨트롤 검색 &gt; 끄기</strong> 순서로 설정하고 설치 파일을 다시 실행해 주세요.</p>
+          <ol class="sac-steps">
+            <li>
+              <h4>이 창이 뜨면 [확인]을 눌러 닫기</h4>
+              <p>설치 파일을 눌러도 아무 반응이 없을 때도 같은 방법으로 해 보세요.</p>
+              <img src="assets/img/install/smart-app-control-error.webp" alt="스마트 앱 컨트롤이 안전하지 않을 수 있는 앱을 차단했습니다라고 적힌 오류 창" width="398" height="281" loading="lazy">
+            </li>
+            <li>
+              <h4>시작을 누르고 검색하기</h4>
+              <div>
+                <p class="sac-query"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M16.2 16.2 21 21M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg><span>스마트<i> </i>앱<i> </i>컨트롤</span></p>
+                <p>노란 칸 두 곳을 <strong>꼭 띄어 써야</strong> 찾을 수 있어요.</p>
+              </div>
+              <a class="help-zoom" href="assets/img/install/smart-app-control-1.webp" target="_blank" rel="noopener noreferrer" aria-label="스마트 앱 컨트롤 검색 화면 새 탭에서 크게 보기"><img src="assets/img/install/smart-app-control-search.webp" alt="Windows 검색창에 스마트 앱 컨트롤을 입력하고 맨 위에 나온 스마트 앱 컨트롤 시스템 설정을 누르는 화면" width="464" height="374" loading="lazy"></a>
+            </li>
+            <li>
+              <h4>[끄기]를 고르기</h4>
+              <p>끄기로 바꾼 뒤 받아 둔 설치 파일을 다시 실행해 주세요.</p>
+              <a class="help-zoom" href="assets/img/install/smart-app-control-off.webp" target="_blank" rel="noopener noreferrer" aria-label="스마트 앱 컨트롤 끄기 화면 새 탭에서 크게 보기"><img src="assets/img/install/smart-app-control-off.webp" alt="스마트 앱 컨트롤 설정 화면에서 끄기를 선택한 모습" width="572" height="464" loading="lazy"></a>
+            </li>
+          </ol>
+          <p class="sac-note">Windows 버전에 따라 한 번 끄면 Windows를 다시 설치해야만 다시 켤 수 있어요.</p>
+        </article>
       </div>
 
       <div class="faq">
@@ -336,6 +363,10 @@
         <details>
           <summary>학교운영위원회(학운위) 심의를 받아야 하나요?</summary>
           <p>스쿨보드는 학운위 심의 대상이 아니에요. 에듀집 ‘미등록 자료 요청’에서 ‘교사용 및 행정업무 지원 서비스’로 분류되어 처리현황이 ‘해당없음’으로 안내돼요. <a href="#school-review">처리 결과와 첨부 화면 확인하기</a></p>
+        </details>
+        <details>
+          <summary>설치 파일을 눌러도 아무것도 실행되지 않아요</summary>
+          <p>Windows 11의 <strong>스마트 앱 컨트롤</strong>이 막고 있을 수 있어요. 시작 메뉴에서 ‘스마트 앱 컨트롤’을 검색해 <strong>[끄기]</strong>를 고른 뒤 다시 실행해 주세요. <a href="#smart-app-control">그림으로 보기</a></p>
         </details>
         <details>
           <summary>실행했는데 창이 안 보이거나 투명하게 보여요</summary>
