@@ -1,0 +1,43 @@
+[
+  {"part": "시작하기", "chapters": [
+    {"id": "overview",   "file": "00-overview.md",   "icon": "house",       "color": "#3b82f6", "nav": "스쿨보드 한눈에"},
+    {"id": "onboarding", "file": "01-onboarding.md", "icon": "rocket",      "color": "#2563eb", "nav": "설치와 첫 설정"},
+    {"id": "window",     "file": "02-window.md",     "icon": "app-window",  "color": "#d946ef", "nav": "창·타이틀바·위젯 모드"}
+  ]},
+  {"part": "매일 쓰는 기능", "chapters": [
+    {"id": "dashboard", "file": "03-dashboard.md", "icon": "layout-dashboard", "color": "#a855f7", "nav": "대시보드"},
+    {"id": "calendar",  "file": "04-calendar.md",  "icon": "calendar",         "color": "#f97316", "nav": "일정·할 일·D-Day"},
+    {"id": "timetable", "file": "05-timetable.md", "icon": "clock",            "color": "#22c55e", "nav": "시간표"},
+    {"id": "memo",      "file": "06-memo.md",      "icon": "sticky-note",      "color": "#eab308", "nav": "메모"},
+    {"id": "notebook",  "file": "07-notebook.md",  "icon": "book-open",        "color": "#14b8a6", "nav": "노트북"},
+    {"id": "daily",     "file": "08-daily.md",     "icon": "utensils",         "color": "#ec4899", "nav": "급식·연락처·즐겨찾기"}
+  ]},
+  {"part": "학급 운영", "chapters": [
+    {"id": "class-basic",   "file": "09-class-basic.md",   "icon": "graduation-cap", "color": "#059669", "nav": "학급관리 ① 학급 운영"},
+    {"id": "class-records", "file": "10-class-records.md", "icon": "clipboard-list", "color": "#10b981", "nav": "학급관리 ② 기록·수집"},
+    {"id": "class-ai",      "file": "11-class-ai.md",      "icon": "sparkles",       "color": "#7c3aed", "nav": "학급관리 ③ AI 기록"}
+  ]},
+  {"part": "학교 업무", "chapters": [
+    {"id": "office",    "file": "12-office.md",    "icon": "building-2", "color": "#6366f1", "nav": "업무관리·교무실"},
+    {"id": "autologin", "file": "13-autologin.md", "icon": "key-round",  "color": "#0891b2", "nav": "자동 로그인·나이스"},
+    {"id": "publish",   "file": "14-publish.md",   "icon": "qr-code",    "color": "#f43f5e", "nav": "온라인 게시(QR)"}
+  ]},
+  {"part": "도구상자", "chapters": [
+    {"id": "tools-docs",  "file": "15-tools-docs.md",  "icon": "file-cog",               "color": "#ef4444", "nav": "문서 도구"},
+    {"id": "tools-class", "file": "16-tools-class.md", "icon": "dices",                  "color": "#06b6d4", "nav": "수업 도구"},
+    {"id": "tools-eval",  "file": "17-tools-eval.md",  "icon": "chart-no-axes-combined", "color": "#0ea5e9", "nav": "평가 도구"},
+    {"id": "tools-admin", "file": "18-tools-admin.md", "icon": "calendar-range",         "color": "#059669", "nav": "학사 운영 도구"}
+  ]},
+  {"part": "똑똑이와 AI", "chapters": [
+    {"id": "mascot", "file": "19-mascot.md", "icon": "smile", "color": "#f59e0b", "nav": "똑똑이"},
+    {"id": "ai-key", "file": "20-ai-key.md", "icon": "bot",   "color": "#8b5cf6", "nav": "AI 키 설정"}
+  ]},
+  {"part": "나만의 스쿨보드", "chapters": [
+    {"id": "settings", "file": "21-settings.md", "icon": "settings", "color": "#4f46e5", "nav": "설정과 테마"},
+    {"id": "sync",     "file": "22-sync.md",     "icon": "cloud",    "color": "#2563eb", "nav": "동기화·모바일·백업"},
+    {"id": "alerts",   "file": "23-alerts.md",   "icon": "bell",     "color": "#ef4444", "nav": "알림"}
+  ]},
+  {"part": "부록", "chapters": [
+    {"id": "faq", "file": "24-faq.md", "icon": "circle-question-mark", "color": "#64748b", "nav": "자주 묻는 질문"}
+  ]}
+]

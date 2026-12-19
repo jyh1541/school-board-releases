@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스쿨보드 매뉴얼 - 설치부터 학급관리까지 따라 하는 사용설명서</title>
+<meta name="description" content="스쿨보드 설치와 첫 설정부터 대시보드, 시간표, 학급관리, 나이스 자동 로그인, 도구상자, AI 기능까지 화면을 보며 그대로 따라 하는 사용설명서입니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F7F9FC">
+<link rel="canonical" href="https://schoolboard.cc/manual">
+<meta property="og:url" content="https://schoolboard.cc/manual">
+<meta property="og:title" content="스쿨보드 매뉴얼">
+<meta property="og:description" content="설치부터 학급관리와 AI 기능까지 화면을 보며 그대로 따라 하는 사용설명서.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="스쿨보드">
+<meta property="og:image" content="https://schoolboard.cc/mobile-images/meta_image.png">
+<meta property="og:image:width" content="1292">
+<meta property="og:image:height" content="657">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{{css}}">
+<noscript><style>.chapter[hidden]{display:block!important}.app{height:auto!important;overflow:visible!important}</style></noscript>
+<script>
+try{var _t=JSON.parse(localStorage.getItem('sbm.theme')||'null');if(_t&&_t!=='default-light')document.documentElement.setAttribute('data-theme',_t);var _f=JSON.parse(localStorage.getItem('sbm.font')||'null');if(_f&&_f!==4)document.documentElement.setAttribute('data-font',_f);if(JSON.parse(localStorage.getItem('sbm.collapsed')||'false'))document.documentElement.classList.add('sb-collapsed')}catch(e){}
+</script>
+</head>
+<body>
+<div class="app">
+  <header class="titlebar">
+    <button class="tb-btn tb-menu" type="button" aria-label="차례 열기" data-action="nav">{{icon:menu}}</button>
+    <a class="brand" href="#home" aria-label="표지로">
+      <img class="brand-mark" src="icon-192.png" alt="" width="30" height="30">
+      <span class="brand-t"><b>스쿨보드 매뉴얼</b><small>따라 하는 사용설명서</small></span>
+    </a>
+    <button class="tb-search" type="button" data-action="search">{{icon:search}}<span class="tb-search-t">기능·메뉴 찾기</span><span class="keys"><kbd>Ctrl</kbd><kbd>K</kbd></span></button>
+    <div class="tb-right">
+      <a class="tb-site hide-sm" href="index.html">{{icon:arrow-left}}홈페이지</a>
+      <div class="tb-progress" title="완료한 장">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="ring-bg"/><circle cx="18" cy="18" r="15" class="ring-fg"/></svg>
+        <span><b data-done-count>0</b>/<span data-total-count>0</span></span>
+      </div>
+      <button class="tb-btn" type="button" data-pop="font" aria-label="글자 크기" aria-expanded="false">{{icon:type}}</button>
+      <button class="tb-btn" type="button" data-pop="theme" aria-label="테마 바꾸기" aria-expanded="false">{{icon:palette}}</button>
+      <button class="tb-btn hide-sm" type="button" data-action="print" aria-label="인쇄">{{icon:printer}}</button>
+    </div>
+  </header>
+
+  <div class="frame">
+    <nav class="sidebar" id="sidebar" aria-label="매뉴얼 차례">
+      <div class="sb-head">
+        <div class="sb-prog-t"><span>학습 진행</span><b><span data-done-count>0</span> / <span data-total-count>0</span>장</b></div>
+        <div class="sb-prog"><i></i></div>
+      </div>
+      <a class="nav-item nav-home" href="#home" data-ch="home" style="--c:var(--primary)" title="표지">{{icon:house}}<span class="nav-t">표지</span></a>
+      <a class="nav-item nav-site" href="index.html" style="--c:var(--muted-fg)" title="스쿨보드 홈페이지">{{icon:arrow-left}}<span class="nav-t">스쿨보드 홈페이지</span></a>
+      <!--NAV-->
+      <div class="sb-foot">
+        <div class="sb-mascot">
+          <button class="sb-ddok" type="button" aria-label="똑똑이에게 팁 듣기" data-clip="idle"></button>
+          <p class="sb-bubble" aria-live="polite">반가워요! 왼쪽 차례에서 배우고 싶은 장을 골라 보세요.</p>
+        </div>
+        <button class="sb-collapse" type="button" data-action="collapse" aria-label="사이드바 접기">{{icon:panel-left-close:i ic-close}}{{icon:panel-left-open:i ic-open}}<span>사이드바 접기</span></button>
+      </div>
+    </nav>
+    <div class="scrim" data-action="nav-close"></div>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="readbar" aria-hidden="true"><i></i></div>
+
+      <article class="chapter home" id="home">
+        <div class="wrap wide">
+          <section class="hero">
+            <div class="hero-text">
+              <div class="hero-kicker">{{icon:sparkles}}선생님을 위한 사용설명서</div>
+              <h1>스쿨보드<br><span class="hl">매뉴얼</span></h1>
+              <p class="hero-sub">오직 교사를 위한 바탕화면 위젯, 스쿨보드.<br>첫 설정부터 학급관리·도구상자·똑똑이까지<br class="hide-sm"> 화면을 보며 그대로 따라 해요.</p>
+              <div class="hero-cta">
+                <a class="btn btn-primary btn-lg" href="#overview">처음부터 시작하기{{icon:arrow-right}}</a>
+                <button class="btn btn-ghost btn-lg" type="button" data-action="search">{{icon:search}}기능 찾기</button>
+                <a class="btn btn-ghost btn-lg" href="index.html#download">{{icon:download}}설치 파일 받기</a>
+              </div>
+              <dl class="hero-stats">
+                <div><dt>장</dt><dd>{{chapters}}</dd></div>
+                <div><dt>섹션</dt><dd>{{sections}}</dd></div>
+                <div><dt>따라하기 단계</dt><dd>{{steps}}</dd></div>
+                <div><dt>그림</dt><dd>{{figs}}</dd></div>
+              </dl>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="mw mw-clock"><div class="mw-h">{{icon:clock}}지금</div><div class="mw-time" data-now-time>08:40</div><div class="mw-date" data-now-date>11월 13일 목요일</div><div class="mw-dday"><b>D-21</b> 2학기 기말고사</div></div>
+              <div class="mw mw-tt"><div class="mw-h">{{icon:clock}}오늘 시간표</div>
+                <ol><li><i>1</i>2-1 수학</li><li><i>2</i>공강</li><li class="now"><i>3</i>2-3 수학<em>지금</em></li><li><i>4</i>2-5 수학</li><li><i>5</i>창체</li></ol></div>
+              <div class="mw mw-meal"><div class="mw-h">{{icon:utensils}}오늘의 급식</div><ul><li>잡곡밥</li><li>소고기미역국</li><li>닭갈비</li><li>배추김치</li><li>요구르트</li></ul></div>
+              <div class="mw mw-todo"><div class="mw-h">{{icon:list-checks}}할 일</div><ul><li class="ok"><i></i>출결 마감 확인</li><li><i></i>학급활동 응답 확인</li><li><i></i>생기부 초안 점검</li></ul></div>
+              <div class="hero-ddok" data-clip="wave"></div>
+            </div>
+          </section>
+
+          <section class="howto">
+            <div class="howto-card">{{icon:panel-left-open}}<b>왼쪽 차례로 이동</b><p>장을 고르면 그 장의 섹션 목록이 펼쳐지고, 읽는 위치가 따라와요.</p></div>
+            <div class="howto-card">{{icon:mouse-pointer-click}}<b>단계 번호를 눌러 체크</b><p>앱을 켜 놓고 따라 한 단계의 번호를 누르면 완료 표시가 남아요.</p></div>
+            <div class="howto-card">{{icon:search}}<b><span class="keys"><kbd>Ctrl</kbd><i>+</i><kbd>K</kbd></span> 로 찾기</b><p>“출결”, “자리배정”처럼 기능 이름으로 바로 찾아가요. 초성 검색도 돼요.</p></div>
+            <div class="howto-card">{{icon:palette}}<b>테마·글자 크기</b><p>오른쪽 위 버튼으로 스쿨보드 앱과 같은 19가지 테마와 6단계 글자 크기를 골라요.</p></div>
+          </section>
+
+          <section class="parts">
+            <div class="sec-label">무엇을 배우나요</div>
+            <div class="part-grid"><!--PARTS--></div>
+          </section>
+
+          <section class="theme-try">
+            <div>
+              <div class="sec-label">테마 체험</div>
+              <p>이 매뉴얼도 스쿨보드처럼 테마가 바뀌어요. 마음에 드는 색을 눌러 보세요.</p>
+            </div>
+            <div class="swatches swatches-row" data-swatches></div>
+          </section>
+        </div>
+      </article>
+
+      <!--ARTICLES-->
+    </main>
+  </div>
+</div>
+
+<div class="pop" id="pop-theme" role="dialog" aria-label="테마" hidden>
+  <div class="pop-h"><b>테마</b><small>스쿨보드 앱의 테마 19가지</small></div>
+  <div class="swatches" data-swatches></div>
+</div>
+<div class="pop pop-font" id="pop-font" role="dialog" aria-label="글자 크기" hidden>
+  <div class="pop-h"><b>글자 크기</b><small>앱처럼 1~6단계 · 기본 4단계</small></div>
+  <div class="font-steps" data-font-steps></div>
+</div>
+
+<div class="modal" id="search" role="dialog" aria-modal="true" aria-label="기능 찾기" hidden>
+  <div class="modal-box">
+    <label class="search-in">{{icon:search}}<input type="search" placeholder="기능·메뉴 이름으로 찾기 (예: 출결, 자리배정, ㅈㄹㅂㅈ)" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></label>
+    <div class="results" role="listbox"></div>
+    <div class="search-foot"><span><kbd>↑</kbd><kbd>↓</kbd> 이동</span><span><kbd>Enter</kbd> 열기</span><span>초성 검색 지원</span></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" type="button" aria-label="닫기">{{icon:x}}</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<div class="modal celebrate" id="celebrate" hidden>
+  <div class="modal-box cel-box">
+    <div class="cel-ddok" data-clip="celebrate"></div>
+    <h2>스쿨보드 마스터 달성!</h2>
+    <p>모든 장을 완료했어요. 이제 학교의 스쿨보드 길잡이가 되어 주세요.</p>
+    <button class="btn btn-primary" type="button" data-action="cel-close">고마워요, 똑똑이!</button>
+  </div>
+</div>
+
+<script>/*DATA*/</script>
+<script src="{{js}}"></script>
+</body>
+</html>

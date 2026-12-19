@@ -1,0 +1,69 @@
+{
+ "fps": 24,
+ "clips": {
+  "idle": {
+   "file": "idle.webp",
+   "frames": 48,
+   "cols": 8,
+   "w": 140,
+   "h": 155,
+   "loop": true
+  },
+  "wave": {
+   "file": "wave.webp",
+   "frames": 24,
+   "cols": 8,
+   "w": 151,
+   "h": 157,
+   "loop": true
+  },
+  "thumbs": {
+   "file": "thumbs.webp",
+   "frames": 24,
+   "cols": 8,
+   "w": 144,
+   "h": 151,
+   "loop": false
+  },
+  "celebrate": {
+   "file": "celebrate.webp",
+   "frames": 48,
+   "cols": 8,
+   "w": 220,
+   "h": 223,
+   "loop": false
+  }
+ },
+ "stills": {
+  "ddok-explain": {
+   "file": "ddok-explain.webp",
+   "w": 196,
+   "h": 220
+  },
+  "ddok-point": {
+   "file": "ddok-point.webp",
+   "w": 220,
+   "h": 201
+  },
+  "ddok-happy": {
+   "file": "ddok-happy.webp",
+   "w": 179,
+   "h": 220
+  },
+  "jjaekkak": {
+   "file": "jjaekkak.webp",
+   "w": 179,
+   "h": 220
+  },
+  "ttobak": {
+   "file": "ttobak.webp",
+   "w": 183,
+   "h": 220
+  },
+  "kkomkkom": {
+   "file": "kkomkkom.webp",
+   "w": 213,
+   "h": 220
+  }
+ }
+}
